@@ -1,0 +1,241 @@
+{
+ "whys": [
+  {
+   "num": "01",
+   "title": "Client-First Approach",
+   "desc": "Every decision is driven by your lifestyle, preferences, and budget — not a templated formula."
+  },
+  {
+   "num": "02",
+   "title": "Transparent Pricing",
+   "desc": "No hidden costs, no surprises. We provide detailed quotations before a single nail is hammered."
+  },
+  {
+   "num": "03",
+   "title": "On-Time Delivery",
+   "desc": "We respect your time. Our structured project plans ensure delivery within committed timelines."
+  },
+  {
+   "num": "04",
+   "title": "Quality Craftsmanship",
+   "desc": "We partner only with skilled artisans and certified vendors who share our standards of excellence."
+  },
+  {
+   "num": "05",
+   "title": "350+ Projects Done",
+   "desc": "From compact apartments to sprawling offices — our portfolio speaks louder than words."
+  },
+  {
+   "num": "06",
+   "title": "Post-Handover Support",
+   "desc": "Our relationship doesn't end at handover. We provide aftercare support for complete peace of mind."
+  }
+ ],
+ "aboutStats": [
+  [
+   "12+",
+   "Years in Business"
+  ],
+  [
+   "350+",
+   "Projects Completed"
+  ],
+  [
+   "98%",
+   "Client Satisfaction"
+  ],
+  [
+   "11",
+   "Services Offered"
+  ]
+ ],
+ "values": [
+  [
+   "fa-handshake",
+   "Integrity",
+   "We operate with full transparency — honest timelines, honest pricing, and honest communication at every step."
+  ],
+  [
+   "fa-star",
+   "Excellence",
+   "We hold ourselves to the highest standards of quality in design, materials, and execution — no shortcuts, ever."
+  ],
+  [
+   "fa-heart",
+   "Client-Centricity",
+   "Your vision drives everything. We listen first, then design — ensuring every space reflects your unique personality."
+  ],
+  [
+   "fa-seedling",
+   "Sustainability",
+   "We responsibly source materials and recommend eco-conscious options that are good for your home and the planet."
+  ],
+  [
+   "fa-lightbulb",
+   "Innovation",
+   "We stay ahead of design trends and technologies — from 3D rendering to smart home integration."
+  ],
+  [
+   "fa-users",
+   "Collaboration",
+   "Great design is a team effort. We work closely with clients, craftsmen, and vendors as true partners."
+  ]
+ ],
+ "team": [
+  [
+   "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80",
+   "Arjun Matharu",
+   "Founder & Lead Designer",
+   "With 12+ years in interior design, Arjun's vision shapes every project at Pal Build Well."
+  ],
+  [
+   "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+   "Sunita Grover",
+   "Senior Interior Designer",
+   "Specialises in residential projects, bringing warmth and elegance to every home she designs."
+  ],
+  [
+   "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80",
+   "Vikram Nair",
+   "3D Visualisation Expert",
+   "Creates photorealistic renders that help clients see their dream spaces before construction begins."
+  ]
+ ],
+ "processSteps": [
+  [
+   "01",
+   "Consultation",
+   "We meet, listen, and understand your vision, lifestyle, space dimensions, and budget constraints."
+  ],
+  [
+   "02",
+   "Concept & Design",
+   "We develop mood boards, space plans, 3D renders, and a detailed design proposal for your approval."
+  ],
+  [
+   "03",
+   "Material Selection",
+   "Together we finalise all materials, finishes, furniture, and fixtures — within budget."
+  ],
+  [
+   "04",
+   "Execution",
+   "Our skilled team and vetted contractors bring the approved design to life with precision and care."
+  ],
+  [
+   "05",
+   "Handover",
+   "Final inspection, punch-list completion, and a proud handover of your beautiful new space."
+  ]
+ ],
+ "projects": [
+  [
+   "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800&q=80",
+   "Luxury Living Room",
+   "Residential · South Delhi",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=800&q=80",
+   "Contemporary Kitchen",
+   "Residential · Dwarka",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&q=80",
+   "Master Bedroom Suite",
+   "Residential · Rohini",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80",
+   "Elegant Dining Area",
+   "Residential · Vasant Kunj",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?w=800&q=80",
+   "Walk-in Wardrobe",
+   "Residential · Greater Kailash",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&q=80",
+   "Modern Bathroom",
+   "Residential · Janakpuri",
+   "residential"
+  ],
+  [
+   "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80",
+   "Tech Office Space",
+   "Commercial · Connaught Place",
+   "commercial"
+  ],
+  [
+   "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=800&q=80",
+   "Creative Agency Office",
+   "Commercial · Gurugram",
+   "commercial"
+  ],
+  [
+   "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80",
+   "Fine Dining Restaurant",
+   "Commercial · Hauz Khas",
+   "commercial"
+  ],
+  [
+   "https://images.unsplash.com/photo-1560066984-138daaa3d35d?w=800&q=80",
+   "Luxury Salon",
+   "Commercial · Lajpat Nagar",
+   "commercial"
+  ],
+  [
+   "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80",
+   "Heritage Home Renovation",
+   "Renovation · Old Delhi",
+   "renovation"
+  ],
+  [
+   "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&q=80",
+   "Kitchen Remodel",
+   "Renovation · Noida",
+   "renovation"
+  ]
+ ],
+ "portfolioTesti": [
+  [
+   "\"Their attention to detail is incredible. Every corner of our home feels intentional and perfect.\"",
+   "Sunita K. · Rohini"
+  ],
+  [
+   "\"Pal Build Well delivered our office on time, on budget, and beyond our expectations. Superb team.\"",
+   "Amar Singh · CEO, Delhi"
+  ],
+  [
+   "\"The 3D visualizations helped us make confident decisions. The actual result matched them perfectly!\"",
+   "Kavya M. · Vasant Kunj"
+  ]
+ ],
+ "faqs": [
+  [
+   "What areas do you serve?",
+   "We primarily serve Delhi NCR — including Delhi, Noida, Gurugram, Faridabad, and Ghaziabad. For large-scale projects, we also travel to other cities."
+  ],
+  [
+   "How much does an interior design project cost?",
+   "Costs vary significantly based on scope, size, and finish level. A basic 2BHK design starts from ₹3–5 lakhs, while premium turnkey projects can range from ₹15–50 lakhs or more. We provide detailed quotations after the initial consultation."
+  ],
+  [
+   "How long does a project take?",
+   "A typical residential project takes 6–14 weeks depending on scope. Larger commercial projects may take 3–6 months. We provide a detailed project schedule at the start."
+  ],
+  [
+   "Do you work with a fixed budget?",
+   "Absolutely. We are experienced at designing beautiful interiors across a wide range of budgets. Transparency is a core value — we will never recommend unnecessary expenditure."
+  ],
+  [
+   "Can I see a 3D preview before work begins?",
+   "Yes! Our 3D Visualization service gives you a photorealistic view of your completed space before a single nail is driven. We encourage all clients to use this service."
+  ]
+ ]
+}

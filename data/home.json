@@ -1,0 +1,65 @@
+{
+ "portfolio": [
+  {
+   "img": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80",
+   "alt": "Luxury Living Room, Delhi",
+   "title": "Luxury Living Room",
+   "meta": "Residential · South Delhi"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=600&q=80",
+   "alt": "Modern Kitchen",
+   "title": "Contemporary Kitchen",
+   "meta": "Residential · Dwarka"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80",
+   "alt": "Corporate Office",
+   "title": "Tech Office Space",
+   "meta": "Commercial · Connaught Place"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80",
+   "alt": "Master Bedroom",
+   "title": "Master Bedroom Suite",
+   "meta": "Residential · Rohini"
+  },
+  {
+   "img": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80",
+   "alt": "Dining Area",
+   "title": "Elegant Dining Area",
+   "meta": "Residential · Vasant Kunj"
+  }
+ ],
+ "testimonials": [
+  {
+   "quote": "\"Pal Build Well transformed our 3BHK in Rohini into something we never imagined possible. The team listened, planned meticulously, and delivered every detail on time. We couldn't be more thrilled with the result.\"",
+   "img": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=100&q=80",
+   "alt": "Priya Sharma",
+   "name": "Priya Sharma",
+   "role": "Homeowner · Rohini, Delhi"
+  },
+  {
+   "quote": "\"We hired Pal Build Well for our new office in Connaught Place. The space now reflects our brand perfectly — modern, professional, and welcoming. Our team loves working here. Highly recommend their commercial design service.\"",
+   "img": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=100&q=80",
+   "alt": "Rajesh Malhotra",
+   "name": "Rajesh Malhotra",
+   "role": "Director · TechNova Solutions"
+  },
+  {
+   "quote": "\"The 3D visualization service was a game-changer. We could see the entire design before a single wall was touched. The renovation of our Vasant Kunj home was completed on time and within budget. Exceptional work!\"",
+   "img": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&q=80",
+   "alt": "Anita Verma",
+   "name": "Anita Verma",
+   "role": "Homeowner · Vasant Kunj, Delhi"
+  }
+ ],
+ "features": [
+  "Expert design team with 12+ years experience",
+  "End-to-end project management",
+  "Transparent pricing & timelines",
+  "Residential & commercial expertise",
+  "3D visualization before execution",
+  "Post-completion support"
+ ]
+}

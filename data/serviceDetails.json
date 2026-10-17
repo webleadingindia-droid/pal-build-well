@@ -1,0 +1,697 @@
+{
+ "3d-visualization": {
+  "title": "3D Visualization",
+  "label": "Service 04 of 11",
+  "image": "https://images.unsplash.com/photo-1626178793926-22b28830aa30?w=900&q=80",
+  "cta_text": "See My Space in 3D",
+  "intro": [
+   "Imagine seeing your finished interior — with every material, colour, piece of furniture, and lighting detail in place — before a single wall is touched. That is exactly what our 3D Visualization service delivers.",
+   "Using industry-leading rendering software, our visualization team creates photorealistic images and immersive walkthroughs of your designed space. This powerful tool eliminates guesswork, enables confident decision-making, and ensures that what gets built is exactly what you envisioned.",
+   "This service is invaluable for both residential and commercial clients — whether you are designing a new home, planning an office fit-out, or pitching a retail concept."
+  ],
+  "features": [
+   "Photorealistic still renders (exterior and interior views)",
+   "360° panoramic room views for immersive exploration",
+   "Animated 3D walkthrough videos of the full design",
+   "Accurate representation of lighting — natural and artificial",
+   "Material and finish visualisation with full texture detail",
+   "Furniture and décor placement exactly as per plan",
+   "Multiple camera angles and viewpoints per room",
+   "Revisions included until you are fully satisfied"
+  ],
+  "process": [
+   {
+    "title": "Design Input",
+    "desc": "We receive the approved floor plan, concept, material specs, and furniture selections."
+   },
+   {
+    "title": "3D Modelling",
+    "desc": "Our team builds an accurate 3D model of your space with all architectural elements."
+   },
+   {
+    "title": "Material & Lighting",
+    "desc": "We apply textures, finishes, and realistic lighting to create atmospheric renders."
+   },
+   {
+    "title": "Render & Review",
+    "desc": "Initial renders are shared for your review and feedback."
+   },
+   {
+    "title": "Final Delivery",
+    "desc": "Revised, high-resolution renders and/or walkthrough video delivered for final sign-off."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-lightbulb",
+    "title": "Concept Development",
+    "desc": "Develop the creative concept that drives the 3D design.",
+    "link": "concept-development"
+   },
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "From 3D approval to complete, move-in ready delivery.",
+    "link": "turnkey-solutions"
+   },
+   {
+    "icon": "fa-couch",
+    "title": "Furniture Selection",
+    "desc": "We source the exact pieces visualised in your 3D renders.",
+    "link": "furniture-selection"
+   }
+  ]
+ },
+ "commercial-interior": {
+  "title": "Commercial Interior Design",
+  "label": "Service 09 of 11",
+  "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=80",
+  "cta_text": "Design My Office",
+  "intro": [
+   "Your commercial space is your brand made physical. It communicates your company's values to every client, partner, and employee who walks through the door — and it directly impacts productivity, morale, and first impressions.",
+   "Our Commercial Interior Design team specialises in creating office spaces, retail environments, restaurants, clinics, salons, and co-working spaces that are strategically designed to support your business goals. We understand that commercial interiors must be functional at scale, durable under daily use, and brand-aligned to the core.",
+   "We have delivered commercial projects across Delhi NCR — from boutique offices in Connaught Place to large retail fit-outs in malls. Every project is delivered on time, on budget, and to the highest commercial standard."
+  ],
+  "features": [
+   "Brand-aligned design concept and strategy",
+   "Ergonomic workplace planning for maximum productivity",
+   "Reception and lobby design for powerful first impressions",
+   "Conference and collaboration zone design",
+   "Retail and display layout optimisation",
+   "Restaurant and F&B interior design",
+   "Clinic, salon, and wellness space design",
+   "Compliance with commercial building regulations"
+  ],
+  "process": [
+   {
+    "title": "Business Brief",
+    "desc": "We understand your brand, your team, your clients, and your business requirements."
+   },
+   {
+    "title": "Concept Design",
+    "desc": "Brand-aligned concept with mood boards, floor plans, and material direction."
+   },
+   {
+    "title": "3D Presentation",
+    "desc": "Photorealistic renders of the proposed space for stakeholder approval."
+   },
+   {
+    "title": "Fit-Out Execution",
+    "desc": "Managed execution with commercial-grade contractors and strict timelines."
+   },
+   {
+    "title": "Handover",
+    "desc": "Thorough inspection, punch-list sign-off, and handover for business operations."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "Complete commercial fit-out managed end-to-end by our team.",
+    "link": "turnkey-solutions"
+   },
+   {
+    "icon": "fa-diagram-project",
+    "title": "Project Management",
+    "desc": "Professional site management for your commercial project.",
+    "link": "project-management"
+   },
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "See your commercial space in photorealistic 3D before build-out.",
+    "link": "3d-visualization"
+   }
+  ]
+ },
+ "concept-development": {
+  "title": "Concept Development",
+  "label": "Service 03 of 11",
+  "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80",
+  "cta_text": "Develop My Concept",
+  "intro": [
+   "Before the first wall is painted or the first tile is laid, a compelling design concept must guide every decision. Our Concept Development service transforms your scattered inspirations into a clear, cohesive creative vision that becomes the DNA of your entire project.",
+   "Our designers curate detailed mood boards, define your colour story, establish material and texture relationships, and create a design narrative that gives your project direction, intentionality, and a unique character.",
+   "This is where your space finds its voice — and where our designers find theirs. The concept is the compass that keeps every subsequent design decision aligned with the original vision."
+  ],
+  "features": [
+   "Deep-dive lifestyle and preference discovery session",
+   "Curated digital and physical mood boards per room",
+   "Colour palette development with paint specifications",
+   "Material and texture story with sample presentations",
+   "Lighting mood and scheme direction",
+   "Style narrative document outlining the design concept",
+   "Reference images for furniture, art, and accessories",
+   "Concept presentation with designer walkthrough"
+  ],
+  "process": [
+   {
+    "title": "Discovery Session",
+    "desc": "An in-depth conversation about your aesthetic preferences, inspirations, and lifestyle."
+   },
+   {
+    "title": "Research & Curation",
+    "desc": "Our designers research global trends and curate references specifically aligned to your brief."
+   },
+   {
+    "title": "Mood Board Creation",
+    "desc": "We assemble rich, detailed mood boards covering palette, materials, lighting, and furniture direction."
+   },
+   {
+    "title": "Concept Presentation",
+    "desc": "A formal presentation of the concept where we walk you through every design decision."
+   },
+   {
+    "title": "Refinement & Sign-off",
+    "desc": "We refine based on your feedback until the concept perfectly captures your vision."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-ruler-combined",
+    "title": "Space Planning",
+    "desc": "Once the concept is approved, we build the perfect layout to support it.",
+    "link": "space-planning"
+   },
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "We render the approved concept into stunning photorealistic visuals.",
+    "link": "3d-visualization"
+   },
+   {
+    "icon": "fa-couch",
+    "title": "Furniture Selection",
+    "desc": "We source furniture and décor that perfectly embodies your concept.",
+    "link": "furniture-selection"
+   }
+  ]
+ },
+ "design-consultation": {
+  "title": "Design Consultation",
+  "label": "Service 01 of 11",
+  "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=900&q=80",
+  "cta_text": "Book a Consultation",
+  "intro": [
+   "Every great interior begins with an honest, in-depth conversation. Our Design Consultation service is the gateway to understanding your space, your lifestyle, and your vision — before committing to any design direction or budget.",
+   "Our senior designers meet with you at your property or at our studio in Sector 22, Begum Pur, Delhi. During this session, we evaluate the existing space, discuss your needs, explore design references, and provide expert guidance on what is achievable within your budget.",
+   "Whether you are renovating a single room or designing an entire home from scratch, the consultation lays the critical groundwork for a successful project."
+  ],
+  "features": [
+   "In-person or virtual consultation with a senior designer",
+   "Detailed spatial assessment and feasibility review",
+   "Budget planning guidance and realistic cost framing",
+   "Style identification through reference exploration",
+   "Discussion of materials, finishes, and furniture options",
+   "Timeline estimation for your specific project scope",
+   "Q&A session to address all your concerns",
+   "Written post-consultation summary with next steps"
+  ],
+  "process": [
+   {
+    "title": "Schedule Meeting",
+    "desc": "Book your consultation online, by phone, or via WhatsApp at a time that suits you."
+   },
+   {
+    "title": "Site / Studio Visit",
+    "desc": "Our designer visits your space (or you visit our studio) for an in-depth assessment."
+   },
+   {
+    "title": "Vision Discovery",
+    "desc": "We explore your style preferences, inspirations, functional needs, and lifestyle requirements."
+   },
+   {
+    "title": "Budget Alignment",
+    "desc": "We provide honest guidance on achievable outcomes within your budget range."
+   },
+   {
+    "title": "Written Summary",
+    "desc": "You receive a clear summary of the consultation with recommended next steps."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-lightbulb",
+    "title": "Concept Development",
+    "desc": "From consultation to a full creative concept with mood boards and palette.",
+    "link": "concept-development"
+   },
+   {
+    "icon": "fa-ruler-combined",
+    "title": "Space Planning",
+    "desc": "Intelligent layout strategies that maximise every square foot.",
+    "link": "space-planning"
+   },
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "See your space in photorealistic 3D before construction begins.",
+    "link": "3d-visualization"
+   }
+  ]
+ },
+ "furniture-selection": {
+  "title": "Furniture Selection",
+  "label": "Service 05 of 11",
+  "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=900&q=80",
+  "cta_text": "Get Furniture Advice",
+  "intro": [
+   "The right furniture can elevate a space from ordinary to extraordinary — and the wrong choice can undermine even the most brilliant design concept. Our Furniture Selection service leverages our extensive network of quality suppliers, manufacturers, and importers to find the perfect pieces for your space.",
+   "We don't just pick furniture from catalogues. We evaluate each piece for its dimensions, material quality, ergonomics, durability, and how it will age in your specific environment. We balance aesthetics with practicality and always work within your approved budget.",
+   "From statement sofas to custom wardrobes, from dining tables to office workstations — we handle the sourcing, procurement, and delivery coordination so you don't have to."
+  ],
+  "features": [
+   "Custom furniture specification sheets per room",
+   "Sourcing from 50+ vetted quality vendors across India",
+   "Custom and bespoke furniture options for unique spaces",
+   "Upholstery and fabric selection with sample presentation",
+   "Ergonomics review for furniture intended for daily use",
+   "Budget tracking and comparison across suppliers",
+   "Procurement management and order coordination",
+   "Delivery scheduling and installation supervision"
+  ],
+  "process": [
+   {
+    "title": "Brief & Budget",
+    "desc": "We clarify your functional needs, style preferences, and budget for each furniture category."
+   },
+   {
+    "title": "Shortlisting",
+    "desc": "We shortlist options from our supplier network and prepare a presentation for review."
+   },
+   {
+    "title": "Client Selection",
+    "desc": "You choose your preferred pieces — with our guidance on quality and long-term value."
+   },
+   {
+    "title": "Procurement",
+    "desc": "We manage all orders, deposits, and timelines with suppliers on your behalf."
+   },
+   {
+    "title": "Delivery & Setup",
+    "desc": "We coordinate delivery, arrange the furniture, and ensure everything is perfect."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "See your furniture in place before you commit to purchasing.",
+    "link": "3d-visualization"
+   },
+   {
+    "icon": "fa-wand-magic-sparkles",
+    "title": "Styling & Setup",
+    "desc": "Complete the look with curated décor, art, and accessories.",
+    "link": "styling-setup"
+   },
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "We handle furniture and everything else from start to finish.",
+    "link": "turnkey-solutions"
+   }
+  ]
+ },
+ "project-management": {
+  "title": "Project Management",
+  "label": "Service 07 of 11",
+  "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80",
+  "cta_text": "Hire a Project Manager",
+  "intro": [
+   "Even the most brilliant interior design can fall apart in execution without disciplined project management. Our Project Management service provides professional oversight of your entire interior project — keeping timelines, budgets, and quality standards firmly on track.",
+   "Some clients prefer to source their own contractors or have already begun construction — but need an experienced professional to coordinate, supervise, and problem-solve on their behalf. That is precisely where our project management team excels.",
+   "We act as your eyes and ears on-site, ensuring every contractor, vendor, and supplier delivers exactly what was promised — on time and within budget."
+  ],
+  "features": [
+   "Dedicated project manager assigned to your project",
+   "Detailed project schedule with milestones and deadlines",
+   "Daily or weekly site supervision reports",
+   "Contractor briefing, coordination, and accountability",
+   "Material delivery scheduling and quality checks",
+   "Budget tracking with weekly financial updates",
+   "Issue identification and rapid resolution",
+   "Client communication portal with real-time updates"
+  ],
+  "process": [
+   {
+    "title": "Project Onboarding",
+    "desc": "We review your design documents, existing contracts, and establish the project baseline."
+   },
+   {
+    "title": "Schedule Creation",
+    "desc": "A detailed, phased project schedule is created and shared with all stakeholders."
+   },
+   {
+    "title": "Site Mobilisation",
+    "desc": "We brief all contractors, confirm material orders, and prepare the site for work."
+   },
+   {
+    "title": "Active Supervision",
+    "desc": "Daily site visits, quality inspections, and progress tracking against the schedule."
+   },
+   {
+    "title": "Completion & Sign-off",
+    "desc": "Final inspections, defect rectification, and handover documentation."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "Want us to manage design AND execution? Our turnkey service covers it all.",
+    "link": "turnkey-solutions"
+   },
+   {
+    "icon": "fa-hammer",
+    "title": "Renovation & Remodeling",
+    "desc": "We manage complex renovation projects with multiple trades on site.",
+    "link": "renovation-remodeling"
+   },
+   {
+    "icon": "fa-building",
+    "title": "Commercial Interior",
+    "desc": "Professional management of large-scale commercial fit-out projects.",
+    "link": "commercial-interior"
+   }
+  ]
+ },
+ "renovation-remodeling": {
+  "title": "Renovation & Remodeling",
+  "label": "Service 10 of 11",
+  "image": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=900&q=80",
+  "cta_text": "Plan My Renovation",
+  "intro": [
+   "A space that once felt fresh can grow dated, cramped, or simply out of step with how you live now. Our Renovation & Remodeling service breathes new life into existing spaces — with sensitivity to what's worth keeping and boldness in what needs to change.",
+   "Whether you want a cosmetic refresh — new paint, new flooring, updated lighting — or a structural transformation involving wall removal, kitchen remodels, bathroom renovations, or full-floor overhauls, our renovation team has the expertise, contractor network, and project management discipline to deliver it cleanly.",
+   "We take the stress out of renovation by managing every trade, every timeline, and every potential disruption — so your home or office is transformed with minimum upheaval to your daily life."
+  ],
+  "features": [
+   "Renovation feasibility assessment and scope definition",
+   "Structural work: wall removal, partition addition, flooring",
+   "Kitchen renovation — cabinets, countertops, appliances",
+   "Bathroom remodelling — full gut renovation or refresh",
+   "False ceiling removal, redesign, and reconstruction",
+   "Electrical rewiring and upgrade to modern standards",
+   "Window and door replacements and modifications",
+   "External façade and balcony renovation"
+  ],
+  "process": [
+   {
+    "title": "Condition Survey",
+    "desc": "We assess the existing space, identify structural issues, and define the renovation scope."
+   },
+   {
+    "title": "Design & Planning",
+    "desc": "We develop a design that respects your existing structure while maximising the transformation."
+   },
+   {
+    "title": "Cost Estimation",
+    "desc": "Detailed, itemised quotation covering all trades — no surprises mid-project."
+   },
+   {
+    "title": "Phased Execution",
+    "desc": "Work is executed in logical phases to minimise disruption and maintain a safe environment."
+   },
+   {
+    "title": "Final Finish",
+    "desc": "All snagging resolved, surfaces cleaned, and space handed over in pristine condition."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-house",
+    "title": "Residential Interior",
+    "desc": "Pair your renovation with a full residential interior redesign.",
+    "link": "residential-interior"
+   },
+   {
+    "icon": "fa-diagram-project",
+    "title": "Project Management",
+    "desc": "Expert management of your renovation with multiple contractors.",
+    "link": "project-management"
+   },
+   {
+    "icon": "fa-wand-magic-sparkles",
+    "title": "Styling & Setup",
+    "desc": "Complete the renovation with beautiful final styling and décor.",
+    "link": "styling-setup"
+   }
+  ]
+ },
+ "residential-interior": {
+  "title": "Residential Interior Design",
+  "label": "Service 08 of 11",
+  "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900&q=80",
+  "cta_text": "Design My Home",
+  "intro": [
+   "Your home is the most personal space you will ever inhabit. It should reflect who you are, support how you live, and feel like a sanctuary the moment you step through the door. Our Residential Interior Design service is built around this belief.",
+   "From compact studio apartments in Dwarka to multi-storey bungalows in South Delhi — our residential team has designed homes across every scale and style. We work closely with you to understand your family's lifestyle, daily routines, and long-term needs before a single line is drawn.",
+   "The result is always a home that is not just beautiful to look at, but genuinely wonderful to live in — functional, comfortable, and unmistakably yours."
+  ],
+  "features": [
+   "Full home design or room-by-room approach available",
+   "Personalised style discovery and concept creation",
+   "Space planning for every room — living, dining, kitchen, bedroom, bathroom",
+   "Custom storage solutions and built-in carpentry",
+   "Kitchen and wardrobe design with modular options",
+   "Children's room design with safety-first approach",
+   "Master bedroom and bathroom design expertise",
+   "Smart home integration planning on request"
+  ],
+  "process": [
+   {
+    "title": "Home Visit",
+    "desc": "We visit your home to assess the space, discuss your brief, and understand your family's needs."
+   },
+   {
+    "title": "Design Development",
+    "desc": "We develop a full design package including plans, concepts, 3D renders, and material boards."
+   },
+   {
+    "title": "Design Approval",
+    "desc": "You review, provide feedback, and give final approval before any work begins."
+   },
+   {
+    "title": "Execution",
+    "desc": "Our trusted contractors execute the design under strict quality supervision."
+   },
+   {
+    "title": "Styling & Handover",
+    "desc": "Final décor, furnishings, and accessories are placed — and your home is ready."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "End-to-end home delivery — design to move-in, completely managed.",
+    "link": "turnkey-solutions"
+   },
+   {
+    "icon": "fa-hammer",
+    "title": "Renovation & Remodeling",
+    "desc": "Transform your existing home with thoughtful renovation.",
+    "link": "renovation-remodeling"
+   },
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "See your home design in stunning 3D before we build it.",
+    "link": "3d-visualization"
+   }
+  ]
+ },
+ "space-planning": {
+  "title": "Space Planning",
+  "label": "Service 02 of 11",
+  "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80",
+  "cta_text": "Plan My Space",
+  "intro": [
+   "Great interiors are built on great plans. Space planning is the science and art of organising your floor plan to maximise functionality, comfort, and visual flow — and it is the backbone of every successful interior project.",
+   "At Pal Build Well, our space planning service goes far beyond simply arranging furniture on a plan. We study how you move through your space, how natural light enters at different times of day, how each room connects to the next, and how every square foot can be put to its best possible use.",
+   "Whether you are working with a compact 1BHK in Delhi or a sprawling commercial floor plate, our planners will find the optimal layout that balances beauty and practicality."
+  ],
+  "features": [
+   "Accurate measured drawings of your existing space",
+   "Multiple layout options with pros and cons analysis",
+   "Traffic flow and circulation optimisation",
+   "Natural light and ventilation mapping",
+   "Furniture placement and zoning strategies",
+   "Storage planning integrated into the design",
+   "Accessibility and safety compliance review",
+   "CAD floor plans delivered in PDF and editable formats"
+  ],
+  "process": [
+   {
+    "title": "Site Measurement",
+    "desc": "We conduct accurate on-site measurements and document the existing conditions of your space."
+   },
+   {
+    "title": "Usage Analysis",
+    "desc": "We map how you use each area — daily routines, traffic patterns, and functional needs."
+   },
+   {
+    "title": "Layout Concepts",
+    "desc": "We develop 2–3 layout options with annotated plans showing furniture zones and circulation paths."
+   },
+   {
+    "title": "Client Review",
+    "desc": "You review the options with our designer, and we refine based on your feedback."
+   },
+   {
+    "title": "Final Plan Delivery",
+    "desc": "A finalised, dimensioned floor plan is delivered as the foundation for the full design."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-comments",
+    "title": "Design Consultation",
+    "desc": "Start with a detailed discussion about your vision, budget, and timeline.",
+    "link": "design-consultation"
+   },
+   {
+    "icon": "fa-cube",
+    "title": "3D Visualization",
+    "desc": "See your approved floor plan brought to life in photorealistic 3D.",
+    "link": "3d-visualization"
+   },
+   {
+    "icon": "fa-key",
+    "title": "Turnkey Solutions",
+    "desc": "Let us manage the full project from planning to perfect completion.",
+    "link": "turnkey-solutions"
+   }
+  ]
+ },
+ "styling-setup": {
+  "title": "Styling & Setup",
+  "label": "Service 11 of 11",
+  "image": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900&q=80",
+  "cta_text": "Style My Space",
+  "intro": [
+   "The final 10% of an interior design project accounts for 90% of what people notice and feel when they walk into a space. Styling & Setup is the art of that final layer — the décor, the art, the plants, the candles, the books, the textiles — that gives a completed space its warmth, character, and soul.",
+   "Our styling team works with an eye for balance, proportion, colour, and storytelling. We don't simply place objects — we curate vignettes and narratives that give each room a sense of life, personality, and intentionality.",
+   "Whether you need a full styling service for a newly completed interior or a décor refresh for an existing space that feels flat, our team will transform it into something that truly feels like home."
+  ],
+  "features": [
+   "Room-by-room styling consultation and plan",
+   "Artwork selection, sourcing, and professional hanging",
+   "Soft furnishing selection: cushions, throws, rugs",
+   "Decorative lighting: table lamps, floor lamps, pendants",
+   "Indoor plant selection and placement",
+   "Book, vase, tray, and object arrangement",
+   "Coffee table and shelf styling",
+   "Photography-ready final presentation of the space"
+  ],
+  "process": [
+   {
+    "title": "Style Discovery",
+    "desc": "We identify your personality, aesthetic, and what \"home\" feels like to you."
+   },
+   {
+    "title": "Sourcing & Curation",
+    "desc": "We source and procure all styling elements from our trusted supplier network."
+   },
+   {
+    "title": "Setup Day",
+    "desc": "Our styling team arrives and transforms your space in a single focused session."
+   },
+   {
+    "title": "Review & Tweaks",
+    "desc": "We walk through the space with you, adjusting and perfecting until it feels just right."
+   },
+   {
+    "title": "Final Reveal",
+    "desc": "Your beautifully styled home or office is revealed — ready to live in and love."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-couch",
+    "title": "Furniture Selection",
+    "desc": "The perfect furniture pairs beautifully with expert styling.",
+    "link": "furniture-selection"
+   },
+   {
+    "icon": "fa-house",
+    "title": "Residential Interior",
+    "desc": "Styling as the final stage of a complete residential design.",
+    "link": "residential-interior"
+   },
+   {
+    "icon": "fa-hammer",
+    "title": "Renovation & Remodeling",
+    "desc": "Style your newly renovated space to absolute perfection.",
+    "link": "renovation-remodeling"
+   }
+  ]
+ },
+ "turnkey-solutions": {
+  "title": "Turnkey Solutions",
+  "label": "Service 06 of 11",
+  "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900&q=80",
+  "cta_text": "Get Turnkey Quote",
+  "intro": [
+   "Our Turnkey Interior Solutions are our most comprehensive offering — a fully managed, end-to-end service where Pal Build Well takes complete ownership of your project from the first design sketch to the day you walk into a finished, move-in ready space.",
+   "You simply share your vision, approve the design, and leave the rest to us. Our experienced team coordinates every aspect — civil work, false ceiling, electrical, plumbing, carpentry, painting, furniture, décor, and final styling — through to a seamless, stress-free completion.",
+   "Turnkey solutions are ideal for clients who want exceptional results without the time, stress, and complexity of managing multiple contractors and vendors themselves."
+  ],
+  "features": [
+   "Single point of contact for the entire project",
+   "Complete design — space planning, concept, 3D renders",
+   "Civil work: demolition, walls, flooring, tiling",
+   "False ceiling, cornices, and architectural features",
+   "Electrical and lighting installation",
+   "Plumbing works for kitchens and bathrooms",
+   "Custom carpentry: wardrobes, kitchens, storage",
+   "Painting, wallpapers, and wall treatments",
+   "Furniture procurement, delivery, and installation",
+   "Final styling, décor, and accessory placement"
+  ],
+  "process": [
+   {
+    "title": "Consultation & Design",
+    "desc": "Full design development including floor plans, 3D visualisations, and material selections."
+   },
+   {
+    "title": "Detailed Quotation",
+    "desc": "A comprehensive, itemised cost breakdown with no hidden charges."
+   },
+   {
+    "title": "Contract & Schedule",
+    "desc": "Formal agreement with a detailed project schedule and milestone plan."
+   },
+   {
+    "title": "Execution",
+    "desc": "Our team manages all contractors, deliveries, and quality checks on-site daily."
+   },
+   {
+    "title": "Handover",
+    "desc": "Final walkthrough, punch-list completion, and a proud key handover."
+   }
+  ],
+  "related": [
+   {
+    "icon": "fa-house",
+    "title": "Residential Interior",
+    "desc": "Turnkey solutions tailored for homes of every size and style.",
+    "link": "residential-interior"
+   },
+   {
+    "icon": "fa-building",
+    "title": "Commercial Interior",
+    "desc": "Complete office and commercial fit-outs from start to finish.",
+    "link": "commercial-interior"
+   },
+   {
+    "icon": "fa-diagram-project",
+    "title": "Project Management",
+    "desc": "Professional coordination for clients who prefer to manage their own contractors.",
+    "link": "project-management"
+   }
+  ]
+ }
+}

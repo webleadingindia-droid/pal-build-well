@@ -1,0 +1,79 @@
+[
+ {
+  "slug": "design-consultation",
+  "icon": "fa-comments",
+  "title": "Design Consultation",
+  "desc": "Expert guidance on style, budget, and spatial potential to kickstart your dream project.",
+  "short": "Your journey begins with a conversation. Our senior designers assess your space, understand your lifestyle, and align on a design direction — all before a single rupee is committed to execution."
+ },
+ {
+  "slug": "space-planning",
+  "icon": "fa-ruler-combined",
+  "title": "Space Planning",
+  "desc": "Intelligent layout strategies that maximise flow, functionality, and aesthetic balance.",
+  "short": "Intelligent space planning is the foundation of great design. We analyse traffic flow, natural light, room proportions, and usage patterns to create layouts that work beautifully in practice."
+ },
+ {
+  "slug": "concept-development",
+  "icon": "fa-lightbulb",
+  "title": "Concept Development",
+  "desc": "Mood boards, material palettes, and design narratives that bring your vision to life.",
+  "short": "We translate your ideas and inspirations into a cohesive design concept complete with mood boards, colour palettes, material stories, and style direction that sets the tone for the entire project."
+ },
+ {
+  "slug": "3d-visualization",
+  "icon": "fa-cube",
+  "title": "3D Visualization",
+  "desc": "Photorealistic renders so you can see — and approve — every detail before construction begins.",
+  "short": "See your new space before construction begins. Our photorealistic 3D renders and walkthroughs let you visualise every detail — furniture placement, finishes, lighting — so there are no surprises."
+ },
+ {
+  "slug": "furniture-selection",
+  "icon": "fa-couch",
+  "title": "Furniture Selection",
+  "desc": "Curated furniture, fixtures, and finishes sourced to perfectly complement your design concept.",
+  "short": "We source and recommend furniture, fixtures, and finishes from a curated network of manufacturers and suppliers — balancing aesthetics, quality, and budget to find the perfect pieces for your space."
+ },
+ {
+  "slug": "turnkey-solutions",
+  "icon": "fa-key",
+  "title": "Turnkey Solutions",
+  "desc": "Complete end-to-end interior delivery — we handle everything from start to move-in day.",
+  "short": "Our most popular offering — a completely hands-off experience where we manage everything from design to delivery. You hand us the key, and we hand it back to a fully finished, move-in ready space."
+ },
+ {
+  "slug": "project-management",
+  "icon": "fa-diagram-project",
+  "title": "Project Management",
+  "desc": "Coordinated execution with skilled vendors, strict timelines, and quality control at every step.",
+  "short": "Professional coordination of contractors, vendors, timelines, and budgets. We act as your on-site representative, ensuring every aspect of your project is executed to the agreed standard."
+ },
+ {
+  "slug": "residential-interior",
+  "icon": "fa-house",
+  "title": "Residential Interior",
+  "desc": "Personalised home designs that balance beauty, comfort, and your everyday lifestyle.",
+  "short": "From 1BHK apartments to sprawling bungalows — we design homes that are deeply personal, beautifully functional, and built to grow with you and your family over time."
+ },
+ {
+  "slug": "commercial-interior",
+  "icon": "fa-building",
+  "title": "Commercial Interior",
+  "desc": "Functional, brand-aligned office and retail spaces designed to impress clients and inspire teams.",
+  "short": "Offices, retail stores, restaurants, clinics — we design commercial spaces that communicate your brand, boost productivity, and make a powerful impression on clients and customers."
+ },
+ {
+  "slug": "renovation-remodeling",
+  "icon": "fa-hammer",
+  "title": "Renovation & Remodeling",
+  "desc": "Breathe new life into existing spaces with thoughtful structural and cosmetic upgrades.",
+  "short": "Give your existing space a new lease of life. Whether it's a cosmetic refresh or a structural overhaul, our renovation team brings precision, care, and creativity to every transformation."
+ },
+ {
+  "slug": "styling-setup",
+  "icon": "fa-wand-magic-sparkles",
+  "title": "Styling & Setup",
+  "desc": "Final-layer décor, art, plants, and accessories that give a space its soul and personality.",
+  "short": "The final chapter of every great interior — we curate artwork, soft furnishings, plants, accessories, and decorative lighting that gives your completed space its warmth, character, and soul."
+ }
+]
