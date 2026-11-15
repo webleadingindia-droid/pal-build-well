@@ -10,6 +10,8 @@ const quick = [
   ['/services', 'Services'],
   ['/portfolio', 'Portfolio'],
   ['/contact', 'Contact'],
+  ['/delhi', 'Interior Designer in Delhi'],
+  ['/noida', 'Interior Designer in Noida'],
 ];
 
 const services = [

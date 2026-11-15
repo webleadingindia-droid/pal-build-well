@@ -11,6 +11,7 @@ const links = [
   ['/about', 'About'],
   ['/services', 'Services'],
   ['/portfolio', 'Portfolio'],
+  ['/service-areas', 'Areas'],
   ['/contact', 'Contact'],
 ];
 
