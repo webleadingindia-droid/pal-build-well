@@ -4,7 +4,7 @@ import PageHero from '@/components/PageHero';
 import BookButton from '@/components/BookButton';
 import pages from '@/data/seoPages.json';
 
-const BASE = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.palbuildwell.com';
+const BASE = process.env.NEXT_PUBLIC_SITE_URL || 'https://palbuildwell.vercel.app';
 const bySlug = Object.fromEntries(pages.map((p) => [p.slug, p]));
 const SERVICES = [
   ['residential-interior', 'Residential Interior'], ['commercial-interior', 'Commercial Interior'],

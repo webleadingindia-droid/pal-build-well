@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.palbuildwell.com/sitemap.xml
+Sitemap: https://palbuildwell.vercel.app/sitemap.xml

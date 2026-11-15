@@ -2,7 +2,7 @@
 """Generates data/seoPages.json (100 keyword pages), public/sitemap.xml, public/robots.txt.
 Run:  SITE_URL=https://www.yourdomain.com python3 scripts/generate_seo_pages.py"""
 import json, os, re, hashlib
-BASE = os.environ.get('SITE_URL', 'https://www.palbuildwell.com').rstrip('/')
+BASE = os.environ.get('SITE_URL', 'https://palbuildwell.vercel.app').rstrip('/')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 U = lambda i: f'https://images.unsplash.com/photo-{i}?w=900&q=80'
 IMG = {'living': '1616486338812-3dadae4b4ace', 'living2': '1524758631624-e2822e304c36', 'decor': '1618221195710-dd6b41faaea6',
