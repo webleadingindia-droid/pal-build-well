@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState, useTransition } from 'react';
+import { useEffect, useRef, useState, useTransition } from 'react';
 import { deleteTestimonial, saveTestimonial } from '@/app/admin/actions';
 
 const blank = {
@@ -15,13 +15,42 @@ const blank = {
 
 export default function TestimonialsManager({ items }) {
   const [form, setForm] = useState(blank);
+  const [open, setOpen] = useState(false);
   const [msg, setMsg] = useState({ type: '', text: '' });
   const [pending, start] = useTransition();
   const fileRef = useRef(null);
   const set = (k, v) => setForm((f) => ({ ...f, [k]: v }));
 
-  function reset() {
+  // Modal close logic (Escape key & scroll lock)
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => e.key === 'Escape' && closeModal();
+    window.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = '';
+    };
+  }, [open]);
+
+  function openAdd() {
     setForm(blank);
+    setMsg({ type: '', text: '' });
+    if (fileRef.current) fileRef.current.value = '';
+    setOpen(true);
+  }
+
+  function openEdit(t) {
+    setForm({ ...t, avatar_url: t.avatar_url || '' });
+    setMsg({ type: '', text: '' });
+    if (fileRef.current) fileRef.current.value = '';
+    setOpen(true);
+  }
+
+  function closeModal() {
+    setOpen(false);
+    setForm(blank);
+    setMsg({ type: '', text: '' });
     if (fileRef.current) fileRef.current.value = '';
   }
 
@@ -32,7 +61,7 @@ export default function TestimonialsManager({ items }) {
       const r = await saveTestimonial(fd);
       if (r.ok) {
         setMsg({ type: 'ok', text: form.id ? 'Testimonial updated.' : 'Testimonial added.' });
-        reset();
+        setTimeout(() => closeModal(), 600);
       } else setMsg({ type: 'err', text: r.error });
     });
   }
@@ -42,7 +71,7 @@ export default function TestimonialsManager({ items }) {
     start(async () => {
       const r = await deleteTestimonial(t.id);
       setMsg(r.ok ? { type: 'ok', text: 'Deleted.' } : { type: 'err', text: r.error });
-      if (form.id === t.id) reset();
+      if (form.id === t.id) closeModal();
     });
   }
 
@@ -50,15 +79,8 @@ export default function TestimonialsManager({ items }) {
     <div className="tm-shell">
       <style>{`
         .tm-shell {
-          display: grid;
-          grid-template-columns: 1.4fr 1fr;
-          gap: 24px;
-          align-items: start;
           font-family: inherit;
           color: #0f172a;
-        }
-        @media (max-width: 900px) {
-          .tm-shell { grid-template-columns: 1fr; }
         }
 
         /* ===== List panel ===== */
@@ -81,6 +103,12 @@ export default function TestimonialsManager({ items }) {
         }
         .tm-title { font-size: 1.1rem; font-weight: 700; margin: 0; }
         .tm-sub { margin: 4px 0 0; font-size: 0.82rem; color: #64748b; }
+
+        .tm-head-right {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
         .tm-count-pill {
           background: #eef2ff;
           color: #4338ca;
@@ -101,7 +129,7 @@ export default function TestimonialsManager({ items }) {
         }
         .tm-empty-icon { font-size: 2rem; margin-bottom: 8px; }
         .tm-empty-title { font-weight: 600; margin: 0 0 4px; }
-        .tm-empty-sub { font-size: 0.85rem; color: #64748b; margin: 0; }
+        .tm-empty-sub { font-size: 0.85rem; color: #64748b; margin: 0 0 14px; }
 
         /* ===== Items ===== */
         .tm-items {
@@ -183,6 +211,9 @@ export default function TestimonialsManager({ items }) {
           transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.05s;
           font-family: inherit;
           white-space: nowrap;
+          display: inline-flex;
+          align-items: center;
+          gap: 6px;
         }
         .tm-btn:active { transform: translateY(1px); }
         .tm-btn:disabled { opacity: 0.55; cursor: not-allowed; }
@@ -214,23 +245,86 @@ export default function TestimonialsManager({ items }) {
           gap: 6px;
         }
 
-        /* ===== Form card ===== */
-        .tm-card {
-          background: #fff;
-          border: 1px solid #e5e7eb;
-          border-radius: 16px;
-          padding: 22px;
-          box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-          position: sticky;
-          top: 20px;
+        /* ================= MODAL ================= */
+        .tm-modal-backdrop {
+          position: fixed;
+          inset: 0;
+          background: rgba(15, 23, 42, 0.55);
+          backdrop-filter: blur(4px);
+          -webkit-backdrop-filter: blur(4px);
+          z-index: 1000;
+          display: flex;
+          align-items: flex-start;
+          justify-content: center;
+          padding: 40px 16px;
+          overflow-y: auto;
+          animation: tm-fade-in 0.18s ease-out;
         }
-        .tm-card-head {
+        @keyframes tm-fade-in {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+
+        .tm-modal {
+          background: #fff;
+          border-radius: 18px;
+          width: 100%;
+          max-width: 560px;
+          box-shadow: 0 24px 64px rgba(15, 23, 42, 0.25);
+          overflow: hidden;
+          animation: tm-slide-up 0.22s ease-out;
+          margin: auto;
+        }
+        @keyframes tm-slide-up {
+          from { opacity: 0; transform: translateY(16px) scale(0.98); }
+          to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .tm-modal-head {
           display: flex;
           align-items: center;
           justify-content: space-between;
-          margin-bottom: 16px;
+          padding: 18px 22px;
+          border-bottom: 1px solid #eef0f4;
+          background: #fafbff;
         }
-        .tm-card-title { font-size: 1rem; font-weight: 700; margin: 0; }
+        .tm-modal-title {
+          font-size: 1.05rem;
+          font-weight: 700;
+          margin: 0;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+        }
+        .tm-modal-close {
+          background: transparent;
+          border: none;
+          width: 32px;
+          height: 32px;
+          border-radius: 8px;
+          font-size: 1.2rem;
+          color: #64748b;
+          cursor: pointer;
+          display: grid;
+          place-items: center;
+          transition: background 0.15s, color 0.15s;
+        }
+        .tm-modal-close:hover { background: #eef0f4; color: #0f172a; }
+
+        .tm-modal-body {
+          padding: 20px 22px;
+          max-height: calc(100vh - 220px);
+          overflow-y: auto;
+        }
+
+        .tm-modal-foot {
+          display: flex;
+          gap: 10px;
+          padding: 16px 22px;
+          border-top: 1px solid #eef0f4;
+          background: #fafbff;
+        }
+        .tm-modal-foot .tm-btn--primary { flex: 1; }
 
         /* ===== Fields ===== */
         .tm-field { margin-bottom: 14px; }
@@ -335,16 +429,18 @@ export default function TestimonialsManager({ items }) {
           border: 1px solid #fecaca;
         }
 
-        /* ===== Actions ===== */
-        .tm-actions { display: flex; gap: 10px; margin-top: 18px; }
-        .tm-actions .tm-btn--primary { flex: 1; }
-
         /* ===== Mobile ===== */
-        @media (max-width: 900px) { .tm-card { position: static; } }
         @media (max-width: 520px) {
           .tm-item { flex-wrap: wrap; }
           .tm-item-actions { flex-direction: row; width: 100%; }
           .tm-item-actions .tm-btn { flex: 1; }
+          .tm-modal-backdrop { padding: 0; }
+          .tm-modal {
+            border-radius: 0;
+            min-height: 100vh;
+            max-width: 100%;
+          }
+          .tm-modal-body { max-height: none; }
         }
       `}</style>
 
@@ -357,14 +453,22 @@ export default function TestimonialsManager({ items }) {
               {items.length} {items.length === 1 ? 'entry' : 'entries'} · manage what shows on your site
             </p>
           </div>
-          <span className="tm-count-pill">{items.length}</span>
+          <div className="tm-head-right">
+            <span className="tm-count-pill">{items.length}</span>
+            <button type="button" className="tm-btn tm-btn--primary" onClick={openAdd}>
+              + Add
+            </button>
+          </div>
         </header>
 
         {items.length === 0 ? (
           <div className="tm-empty">
             <div className="tm-empty-icon">💬</div>
             <p className="tm-empty-title">No testimonials yet</p>
-            <p className="tm-empty-sub">Add your first client testimonial using the form →</p>
+            <p className="tm-empty-sub">Add your first client testimonial to get started</p>
+            <button type="button" className="tm-btn tm-btn--primary" onClick={openAdd}>
+              + Add testimonial
+            </button>
           </div>
         ) : (
           <ul className="tm-items">
@@ -395,7 +499,7 @@ export default function TestimonialsManager({ items }) {
                   <button
                     type="button"
                     className="tm-btn tm-btn--ghost"
-                    onClick={() => setForm({ ...t, avatar_url: t.avatar_url || '' })}
+                    onClick={() => openEdit(t)}
                   >
                     Edit
                   </button>
@@ -413,118 +517,135 @@ export default function TestimonialsManager({ items }) {
         )}
       </section>
 
-      {/* ================= FORM ================= */}
-      <form className="tm-card" onSubmit={onSubmit}>
-        <header className="tm-card-head">
-          <h3 className="tm-card-title">
-            {form.id ? 'Edit testimonial' : 'Add testimonial'}
-          </h3>
-          {form.id && <span className="tm-badge tm-badge--accent">Editing</span>}
-        </header>
+      {/* ================= MODAL ================= */}
+      {open && (
+        <div
+          className="tm-modal-backdrop"
+          onClick={(e) => { if (e.target === e.currentTarget) closeModal(); }}
+        >
+          <div className="tm-modal" role="dialog" aria-modal="true" aria-labelledby="tm-modal-title">
+            <div className="tm-modal-head">
+              <h3 className="tm-modal-title" id="tm-modal-title">
+                {form.id ? 'Edit testimonial' : 'Add testimonial'}
+                {form.id && <span className="tm-badge tm-badge--accent">Editing</span>}
+              </h3>
+              <button
+                type="button"
+                className="tm-modal-close"
+                onClick={closeModal}
+                aria-label="Close"
+              >
+                ✕
+              </button>
+            </div>
 
-        <input type="hidden" name="id" value={form.id} readOnly />
+            <form onSubmit={onSubmit}>
+              <div className="tm-modal-body">
+                <input type="hidden" name="id" value={form.id} readOnly />
 
-        <div className="tm-field">
-          <label htmlFor="tm-quote">Quote <span className="tm-req">*</span></label>
-          <textarea
-            id="tm-quote"
-            name="quote"
-            required
-            rows={4}
-            placeholder="What did the client say about your work?"
-            value={form.quote}
-            onChange={(e) => set('quote', e.target.value)}
-          />
+                <div className="tm-field">
+                  <label htmlFor="tm-quote">Quote <span className="tm-req">*</span></label>
+                  <textarea
+                    id="tm-quote"
+                    name="quote"
+                    required
+                    rows={4}
+                    placeholder="What did the client say about your work?"
+                    value={form.quote}
+                    onChange={(e) => set('quote', e.target.value)}
+                  />
+                </div>
+
+                <div className="tm-field">
+                  <label htmlFor="tm-name">Client name <span className="tm-req">*</span></label>
+                  <input
+                    id="tm-name"
+                    type="text"
+                    name="name"
+                    required
+                    placeholder="e.g. Priya Sharma"
+                    value={form.name}
+                    onChange={(e) => set('name', e.target.value)}
+                  />
+                </div>
+
+                <div className="tm-field">
+                  <label htmlFor="tm-role">Role / location</label>
+                  <input
+                    id="tm-role"
+                    type="text"
+                    name="role"
+                    placeholder="Homeowner · Rohini, Delhi"
+                    value={form.role}
+                    onChange={(e) => set('role', e.target.value)}
+                  />
+                </div>
+
+                <div className="tm-field">
+                  <label htmlFor="tm-file">Upload photo <span className="tm-optional">(optional)</span></label>
+                  <input
+                    id="tm-file"
+                    type="file"
+                    name="file"
+                    accept="image/*"
+                    ref={fileRef}
+                    className="tm-file"
+                  />
+                </div>
+
+                <div className="tm-field">
+                  <label htmlFor="tm-url">…or photo URL</label>
+                  <input
+                    id="tm-url"
+                    type="url"
+                    name="avatar_url"
+                    placeholder="https://…"
+                    value={form.avatar_url}
+                    onChange={(e) => set('avatar_url', e.target.value)}
+                  />
+                </div>
+
+                <div className="tm-field">
+                  <label htmlFor="tm-sort">Sort order</label>
+                  <input
+                    id="tm-sort"
+                    type="number"
+                    name="sort_order"
+                    value={form.sort_order}
+                    onChange={(e) => set('sort_order', e.target.value)}
+                  />
+                </div>
+
+                <label className="tm-switch">
+                  <input
+                    type="checkbox"
+                    name="is_published"
+                    checked={form.is_published}
+                    onChange={(e) => set('is_published', e.target.checked)}
+                  />
+                  <span className="tm-switch-track"><span className="tm-switch-thumb" /></span>
+                  <span className="tm-switch-label">Published on site</span>
+                </label>
+
+                {msg.text && (
+                  <p className={`tm-msg ${msg.type === 'ok' ? 'tm-msg--ok' : 'tm-msg--err'}`}>
+                    {msg.text}
+                  </p>
+                )}
+              </div>
+
+              <div className="tm-modal-foot">
+                <button type="submit" className="tm-btn tm-btn--primary" disabled={pending}>
+                  {pending ? 'Saving…' : form.id ? 'Update testimonial' : 'Add testimonial'}
+                </button>
+                <button type="button" className="tm-btn tm-btn--ghost" onClick={closeModal}>
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </div>
         </div>
-
-        <div className="tm-field">
-          <label htmlFor="tm-name">Client name <span className="tm-req">*</span></label>
-          <input
-            id="tm-name"
-            type="text"
-            name="name"
-            required
-            placeholder="e.g. Priya Sharma"
-            value={form.name}
-            onChange={(e) => set('name', e.target.value)}
-          />
-        </div>
-
-        <div className="tm-field">
-          <label htmlFor="tm-role">Role / location</label>
-          <input
-            id="tm-role"
-            type="text"
-            name="role"
-            placeholder="Homeowner · Rohini, Delhi"
-            value={form.role}
-            onChange={(e) => set('role', e.target.value)}
-          />
-        </div>
-
-        <div className="tm-field">
-          <label htmlFor="tm-file">Upload photo <span className="tm-optional">(optional)</span></label>
-          <input
-            id="tm-file"
-            type="file"
-            name="file"
-            accept="image/*"
-            ref={fileRef}
-            className="tm-file"
-          />
-        </div>
-
-        <div className="tm-field">
-          <label htmlFor="tm-url">…or photo URL</label>
-          <input
-            id="tm-url"
-            type="url"
-            name="avatar_url"
-            placeholder="https://…"
-            value={form.avatar_url}
-            onChange={(e) => set('avatar_url', e.target.value)}
-          />
-        </div>
-
-        <div className="tm-field">
-          <label htmlFor="tm-sort">Sort order</label>
-          <input
-            id="tm-sort"
-            type="number"
-            name="sort_order"
-            value={form.sort_order}
-            onChange={(e) => set('sort_order', e.target.value)}
-          />
-        </div>
-
-        <label className="tm-switch">
-          <input
-            type="checkbox"
-            name="is_published"
-            checked={form.is_published}
-            onChange={(e) => set('is_published', e.target.checked)}
-          />
-          <span className="tm-switch-track"><span className="tm-switch-thumb" /></span>
-          <span className="tm-switch-label">Published on site</span>
-        </label>
-
-        {msg.text && (
-          <p className={`tm-msg ${msg.type === 'ok' ? 'tm-msg--ok' : 'tm-msg--err'}`}>
-            {msg.text}
-          </p>
-        )}
-
-        <div className="tm-actions">
-          <button type="submit" className="tm-btn tm-btn--primary" disabled={pending}>
-            {pending ? 'Saving…' : form.id ? 'Update testimonial' : 'Add testimonial'}
-          </button>
-          {form.id && (
-            <button type="button" className="tm-btn tm-btn--ghost" onClick={reset}>
-              Cancel
-            </button>
-          )}
-        </div>
-      </form>
+      )}
     </div>
   );
 }
