@@ -6,6 +6,10 @@ import { s } from '@/lib/css';
 import services from '@/data/services.json';
 import misc from '@/data/misc.json';
 import home from '@/data/home.json';
+import { getProjects, getTestimonials } from '@/lib/data';
+
+// Re-fetch Supabase content at most once a minute (admin edits also trigger instant revalidation)
+export const revalidate = 60;
 
 const heroStats = [
   [12, '+', 'Years Experience'],
@@ -14,7 +18,8 @@ const heroStats = [
   [11, '', 'Core Services'],
 ];
 
-export default function HomePage() {
+export default async function HomePage() {
+  const [homeProjects, testimonials] = await Promise.all([getProjects({ homeOnly: true }), getTestimonials()]);
   return (
     <>
       {/* HERO */}
@@ -202,7 +207,7 @@ export default function HomePage() {
           </div>
 
           <div className="portfolio-grid fade-up">
-            {home.portfolio.map((p) => (
+            {homeProjects.map((p) => (
               <div className="port-item" key={p.title}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={p.img} alt={p.alt} />
@@ -232,7 +237,7 @@ export default function HomePage() {
             <h2>What Our Clients Say</h2>
             <div className="divider-center"></div>
           </div>
-          <TestimonialSlider items={home.testimonials} />
+          <TestimonialSlider items={testimonials} />
         </div>
       </section>
 

@@ -1,20 +1,32 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import Link from 'next/link';
 import services from '@/data/services.json';
 import { s } from '@/lib/css';
 
 export default function ContactForm() {
   const [status, setStatus] = useState('idle'); // idle | sending | success
-  const timer = useRef(null);
-  useEffect(() => () => clearTimeout(timer.current), []);
+  const [error, setError] = useState('');
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
+    setError('');
     setStatus('sending');
-    // No backend: simulate sending, like the original script.js
-    timer.current = setTimeout(() => setStatus('success'), 900);
+    const data = Object.fromEntries(new FormData(e.currentTarget).entries());
+    try {
+      const res = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...data, type: 'contact' }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(json.error || 'Something went wrong. Please try again.');
+      setStatus('success');
+    } catch (err) {
+      setError(err.message);
+      setStatus('idle');
+    }
   }
 
   return (
@@ -29,6 +41,7 @@ export default function ContactForm() {
       </div>
 
       <form noValidate onSubmit={handleSubmit} style={{ display: status === 'success' ? 'none' : 'block' }}>
+        <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', opacity: 0, height: 0, width: 0 }} />
         <div className="form-row">
           <div className="form-group">
             <label htmlFor="c-name">Full Name *</label>
@@ -73,6 +86,12 @@ export default function ContactForm() {
             required
           ></textarea>
         </div>
+
+        {error && (
+          <p role="alert" style={s('color:#c0392b;font-size:0.9rem;margin-bottom:14px;')}>
+            {error}
+          </p>
+        )}
 
         <button
           type="submit"

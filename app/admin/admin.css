@@ -1,0 +1,50 @@
+.adm{--bg:#f6f4ef;--card:#fff;--ink:#222;--muted:#777;--line:#e6e1d8;--gold:#b8924d;--red:#c0392b;--green:#2e7d4f;
+  min-height:100vh;background:var(--bg);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:15px;line-height:1.5}
+.adm *{box-sizing:border-box}
+.adm h1,.adm h2,.adm h3{font-family:'Cormorant Garamond',Georgia,serif;margin:0 0 8px;color:var(--ink)}
+.adm-top{background:#1f1d1a;color:#fff;display:flex;align-items:center;gap:20px;padding:12px 24px;flex-wrap:wrap}
+.adm-top strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;margin-right:12px}
+.adm-top a{color:#d9d3c7;text-decoration:none;padding:6px 10px;border-radius:4px}
+.adm-top a:hover{background:#34312c;color:#fff}
+.adm-top .sp{flex:1}
+.adm-main{max-width:1150px;margin:0 auto;padding:28px 20px 60px}
+.adm-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:18px 0 24px}
+.adm-stat{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+.adm-stat b{display:block;font-size:1.8rem;font-family:'Cormorant Garamond',Georgia,serif}
+.adm-stat span{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.adm-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.adm input[type=text],.adm input[type=email],.adm input[type=password],.adm input[type=number],.adm input[type=url],.adm input[type=file],.adm select,.adm textarea,.adm input[type=search]{
+  width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:5px;background:#fff;font:inherit;color:var(--ink)}
+.adm-bar input,.adm-bar select{width:auto;min-width:150px}
+.adm textarea{min-height:90px;resize:vertical}
+.adm label{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.adm-btn{display:inline-block;border:0;border-radius:5px;padding:9px 16px;font:inherit;font-weight:600;cursor:pointer;background:var(--gold);color:#fff;text-decoration:none}
+.adm-btn:hover{filter:brightness(.93)}
+.adm-btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.adm-btn.danger{background:#fff;color:var(--red);border:1px solid #e8c3be}
+.adm-btn.sm{padding:5px 10px;font-size:.82rem}
+.adm-btn:disabled{opacity:.55;cursor:wait}
+.adm-card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px;margin-bottom:12px}
+.adm-lead-head{display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.adm-lead-head h3{font-size:1.25rem;margin:0}
+.adm-meta{color:var(--muted);font-size:.85rem}
+.adm-tag{display:inline-block;padding:2px 9px;border-radius:99px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:#eee;color:#555}
+.adm-tag.new{background:#fdecc8;color:#8a5a00}.adm-tag.contacted{background:#dbeafe;color:#1e4fa0}.adm-tag.closed{background:#d9f0e2;color:var(--green)}
+.adm-tag.appointment{background:#efe3cf;color:#7a5a22}
+.adm-lead-body{margin-top:10px;display:grid;gap:6px}
+.adm-msg{background:#faf8f4;border-left:3px solid var(--gold);padding:10px 12px;white-space:pre-wrap;border-radius:3px}
+.adm-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.adm-actions select{width:auto}
+.adm-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:22px;align-items:start}
+@media(max-width:900px){.adm-grid{grid-template-columns:1fr}}
+.adm-item{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px;margin-bottom:10px}
+.adm-item img{width:84px;height:64px;object-fit:cover;border-radius:4px;flex:none;background:#eee}
+.adm-item .t{flex:1;min-width:0}
+.adm-item .t b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.adm-err{color:var(--red);font-size:.9rem;margin:8px 0}
+.adm-ok{color:var(--green);font-size:.9rem;margin:8px 0}
+.adm-check{display:flex;gap:8px;align-items:center;margin:12px 0 0;text-transform:none;letter-spacing:0;font-size:.92rem;color:var(--ink)}
+.adm-check input{width:auto}
+.adm-login{max-width:380px;margin:12vh auto;padding:0 20px}
+.adm-login .adm-card{padding:26px}
+.adm-empty{color:var(--muted);text-align:center;padding:40px 10px}

@@ -3,6 +3,7 @@ import { PopupProvider } from '@/components/PopupProvider';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Reveal from '@/components/Reveal';
+import HideOnAdmin from '@/components/HideOnAdmin';
 
 export const metadata = {
   title: {
@@ -41,9 +42,13 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <PopupProvider>
-          <Navbar />
+          <HideOnAdmin>
+            <Navbar />
+          </HideOnAdmin>
           {children}
-          <Footer />
+          <HideOnAdmin>
+            <Footer />
+          </HideOnAdmin>
         </PopupProvider>
         <Reveal />
       </body>

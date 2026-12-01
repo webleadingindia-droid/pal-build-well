@@ -22,6 +22,7 @@ export function PopupProvider({ children }) {
 
 function AppointmentPopup({ isOpen, onClose }) {
   const [status, setStatus] = useState('idle'); // idle | sending | success
+  const [error, setError] = useState('');
   const formRef = useRef(null);
   const timers = useRef([]);
 
@@ -43,22 +44,31 @@ function AppointmentPopup({ isOpen, onClose }) {
 
   useEffect(() => () => timers.current.forEach(clearTimeout), []);
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault();
+    setError('');
     setStatus('sending');
-    // No backend: simulate the request, exactly like the original script.js
-    timers.current.push(
-      setTimeout(() => {
-        setStatus('success');
-        timers.current.push(
-          setTimeout(() => {
-            formRef.current?.reset();
-            setStatus('idle');
-            onClose();
-          }, 3500)
-        );
-      }, 1000)
-    );
+    const data = Object.fromEntries(new FormData(e.currentTarget).entries());
+    try {
+      const res = await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...data, type: 'appointment' }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(json.error || 'Something went wrong. Please try again.');
+      setStatus('success');
+      timers.current.push(
+        setTimeout(() => {
+          formRef.current?.reset();
+          setStatus('idle');
+          onClose();
+        }, 3500)
+      );
+    } catch (err) {
+      setError(err.message);
+      setStatus('idle');
+    }
   }
 
   return (
@@ -95,6 +105,7 @@ function AppointmentPopup({ isOpen, onClose }) {
             onSubmit={handleSubmit}
             style={{ display: status === 'success' ? 'none' : 'block' }}
           >
+            <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', opacity: 0, height: 0, width: 0 }} />
             <div className="form-row">
               <div className="form-group">
                 <label htmlFor="ap-name">Full Name *</label>
@@ -129,6 +140,12 @@ function AppointmentPopup({ isOpen, onClose }) {
               <label htmlFor="ap-message">Message (Optional)</label>
               <textarea id="ap-message" name="message" rows={3} placeholder="Tell us about your project…"></textarea>
             </div>
+
+            {error && (
+              <p role="alert" style={s('color:#c0392b;font-size:0.9rem;margin-bottom:14px;')}>
+                {error}
+              </p>
+            )}
 
             <button
               type="submit"
